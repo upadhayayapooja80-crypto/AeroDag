@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroDag Dashboard</title>
+    <link rel="stylesheet" href="./dashboard.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AeroDag</h1>
+        <button onclick="location.reload()">Refresh Dashboard</button>
+        <p>Every workflow. One control plane.</p>
+    </header>
+
+    <main>
+
+        <h2>Dashboard Overview</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Engine Health</h3>
+                <h2 class="green">98%</h2>
+                <p>Engine Status: Healthy</p>
+            </div>
+
+            <div class="card">
+                <h3>Running Workflows</h3>
+                <h2 class="blue">08</h2>
+                <p>Currently Running</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Workflows</h3>
+                <h2 class="green">125</h2>
+                <p>Successfully Completed</p>
+            </div>
+
+            <div class="card">
+                <h3>Failed Workflows</h3>
+                <h2 class="red">05</h2>
+                <p>Workflow Failed</p>
+            </div>
+
+        </div>
+
+        <section class="box">
+            <h2>Resource Usage</h2>
+
+            <p>CPU Usage - 65%</p>
+            <div class="progress"><div class="cpu"></div></div>
+
+            <p>Memory Usage - 45%</p>
+            <div class="progress"><div class="memory"></div></div>
+
+            <p>Disk I/O - 70%</p>
+            <div class="progress"><div class="disk"></div></div>
+
+            <p>Network Usage - 55%</p>
+            <div class="progress"><div class="network"></div></div>
+        </section>
+
+        <section class="box">
+            <h2>Throughput</h2>
+            <p>Workflow Processing Overview</p>
+
+            <div class="chart">
+                <div style="height:40%"></div>
+                <div style="height:65%"></div>
+                <div style="height:50%"></div>
+                <div style="height:85%"></div>
+                <div style="height:70%"></div>
+                <div style="height:95%"></div>
+                <div style="height:60%"></div>
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>Running Workflows</h2>
+
+            <input type="text" id="searchInput"
+placeholder="Search workflows..." onkeyup="searchWorkflow()">
+
+            <table>
+                <tr>
+                    <th>Workflow Name</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>Data Processing</td>
+                    <td class="blue">Running</td>
+                    <button onclick="viewWorkflow('Data Processing')">View</button>
+                </tr>
+
+                <tr>
+                    <td>File Upload</td>
+                    <td class="blue">Running</td>
+                     <button onclick="viewWorkflow('File Upload')">View</button>
+                </tr>
+
+                <tr>
+                    <td>Data Analysis</td>
+                    <td class="blue">Running</td>
+                    <button onclick="viewWorkflow('Data Analysis')">View</button>
+                </tr>
+            </table>
+            <h2>Completed Workflows</h2>
+
+<table>
+    <tr>
+        <th>Workflow Name</th>
+        <th>Status</th>
+    </tr>
+    <tr>
+        <td>Data Backup</td>
+        <td>Completed</td>
+    </tr>
+    <tr>
+        <td>Report Generation</td>
+        <td>Completed</td>
+    </tr>
+</table>
+
+<h2>Failed Workflows</h2>
+
+<table>
+    <tr>
+        <th>Workflow Name</th>
+        <th>Status</th>
+    </tr>
+    <tr>
+        <td>Email Processing</td>
+        <td>Failed</td>
+    </tr>
+</table>
+        </section>
+
+    </main>
+
+    <footer>
+        AeroDag Workflow Orchestration Engine
+    </footer>
+<script>
+
+function searchWorkflow() {
+
+    let input = document.getElementById("searchInput").value.toLowerCase();
+
+    let rows = document.querySelectorAll("table tr");
+
+    for (let i = 1; i < rows.length; i++) {
+
+        let workflow = rows[i].cells[0].innerText.toLowerCase();
+
+        if (workflow.includes(input)) {
+            rows[i].style.display = "";
+        } else {
+            rows[i].style.display = "none";
+        }
+
+    }
+
+}
+
+</script>
+<script>
+function viewWorkflow(name) {
+    alert("Workflow Name: " + name + "\nStatus: Running");
+}
+</script>
+</body>
+</html>
