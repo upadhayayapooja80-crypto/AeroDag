@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d19;
+    color: white;
+}
+
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 400px;
+    padding: 40px;
+    background: #111c2e;
+    border: 1px solid #26364b;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 255, 120, 0.1);
+}
+
+h1 {
+    color: #00ff88;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #aab6c5;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #aab6c5;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    background: #080d19;
+    border: 1px solid #34445a;
+    border-radius: 6px;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #00ff88;
+}
+
+.forgot {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.forgot a {
+    color: #00ff88;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.login-button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #00ff88;
+    color: #080d19;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+cursor: pointer;
+font-size: 15px;
+}
+
+.login-button:hover {
+    background: #00cc70;
+}
+
+.footer {
+    color: #78889c;
+    font-size: 12px;
+    margin-top: 30px;
+}
+.login-button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #00ff88;
+    color: #080d19;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.login-button:hover {
+    background: #00cc70;
+}
+
+@media (max-width: 500px) {
+    .login-box {
+        width: 90%;
+        padding: 25px;
+    }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroDag - Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-box">
+
+            <h1>AeroDag</h1>
+            <p class="subtitle">Workflow Orchestration Engine</p>
+
+            <h2>Welcome Back!</h2>
+            <p class="description">Sign in to continue to your dashboard</p>
+
+            
+
+                <form action="dashboard.html">
+
+    <label>Email Address</label>
+    <input type="email"
+           placeholder="Enter your email"
+           required
+           oninvalid="this.setCustomValidity('Please enter your email')"
+           oninput="this.setCustomValidity('')">
+
+    <label>Password</label>
+    <input type="password"
+           placeholder="Enter your password"
+           required
+           oninvalid="this.setCustomValidity('Please enter your password')"
+           oninput="this.setCustomValidity('')">
+
+    <div class="forgot">
+        <a href="#">Forgot Password?</a>
+    </div>
+
+    <button type="submit" class="login-button">Sign In</button>
+
+</form>
+            
+
+            <p class="footer">AeroDag © 2026. All rights reserved.</p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
